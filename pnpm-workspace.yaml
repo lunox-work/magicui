@@ -15,3 +15,6 @@ allowBuilds:
   esbuild: false
   # Installs the git hooks.
   lefthook: true
+
+minimumReleaseAgeExclude:
+  - vibegarden@0.6.20
